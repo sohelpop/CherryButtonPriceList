@@ -1,6 +1,6 @@
 {
   "version": "1.0.0",
-  "priceDate": "2026-07-11",
+  "priceDate": "2026-07-12",
   "csvUrl": "https://raw.githubusercontent.com/sohelpop/CherryButtonPriceList/main/PriceList.csv",
   "forceUpdate": false,
   "message": "Latest Price List Available",
