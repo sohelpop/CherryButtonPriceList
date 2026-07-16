@@ -1,6 +1,6 @@
 {
-  "appVersion": "1.0.0",
+  "appVersion": "1.0.1",
   "priceVersion": 1,
-  "priceDate": "2026-07-12",
+  "priceDate": "2026-07-16",
   "csvUrl": "https://raw.githubusercontent.com/sohelpop/CherryButtonPriceList/main/PriceList.csv"
 }
