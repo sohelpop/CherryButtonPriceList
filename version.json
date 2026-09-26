@@ -2,5 +2,11 @@
   "appVersion": "1.0.2",
   "priceVersion": 2,
   "priceDate": "2026-08-05",
-  "csvUrl": "https://raw.githubusercontent.com/sohelpop/CherryButtonPriceList/main/PriceList.csv"
+  "csvUrl": "https://raw.githubusercontent.com/sohelpop/CherryButtonPriceList/main/PriceList.csv",
+
+  "androidVersion": "1.0.2",
+  "androidUrl": "",
+
+  "iosVersion": "1.0.2",
+  "iosUrl": ""
 }
